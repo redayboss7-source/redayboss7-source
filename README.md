@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Reday</h1>
+<h3 align="center">A Passionate Web Developer from Bangladesh</h3>
 
-<!--
-**redayboss7-source/redayboss7-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🌱 I’m currently learning **JavaScript**
+- 💻 I love building **Web Applications**
+- 🎯 My goal is to become a **Full Stack Developer**
+- 🚀 Always learning new technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Skills
+<p>
+HTML | CSS | JavaScript | Git | GitHub
+</p>
+
+---
+
+### 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=redayboss7-source&show_icons=true&theme=tokyonight)
+
+---
+
+### 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=redayboss7-source&theme=tokyonight)
+
+---
+
+### 🧠 Most Used Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=redayboss7-source&layout=compact&theme=tokyonight)
+
+---
+
+### ⚡ Fun Fact
+I love coding and learning new tech every day 🚀
